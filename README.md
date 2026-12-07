@@ -21,7 +21,7 @@
 
 ## 💡 L'idea
 
-FAMI INTEGRA nasce da un'intuizione di **Giovanni Campese**, ex sindaco di **Monteleone di Puglia**, uno dei borghi dell'Appennino Dauno che ha fatto dell'accoglienza una leva concreta di rigenerazione territoriale.
+FAMI INTEGRA nasce da un'intuizione dell'ex amministrazione di Monteleone di Puglia guidata da **Giovanni Campese**, uno dei borghi dell'Appennino Dauno che ha fatto dell'accoglienza una leva concreta di rigenerazione territoriale.
 
 L'osservazione di partenza è semplice ma decisiva: **il momento più fragile del percorso di integrazione non è l'accoglienza, è l'uscita.** Quando un beneficiario esce da un progetto SAI, le informazioni su di lui — competenze, nucleo familiare, comune di riferimento, data di uscita — sono già tutte disponibili. Ciò che manca è uno strumento che le metta *in relazione* con le opportunità reali del territorio: case sfitte, aziende che cercano personale, servizi welfare attivabili.
 
